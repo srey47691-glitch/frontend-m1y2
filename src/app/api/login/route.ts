@@ -1,7 +1,6 @@
 
 
 export async function GET() {
-  return Response.json({
-    projectName: 'Next.js',
-  })
+  return Response.json
+    ({ message: "Login endpoint" });
 }

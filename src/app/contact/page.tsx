@@ -1,8 +1,6 @@
 
 
 
-
-
 export default function Contactpage() {
   return (
     <div>
@@ -10,3 +8,13 @@ export default function Contactpage() {
     </div>
   );
 }
+
+
+
+
+
+
+
+
+
+

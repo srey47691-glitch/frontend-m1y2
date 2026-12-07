@@ -10,6 +10,27 @@ export default function User() {
     </div>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // export default async function UserDetailPage(
 //   {
 //    params

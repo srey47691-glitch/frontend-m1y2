@@ -10,6 +10,7 @@ export default async function UserP({
 }) {
   const { id } = await params;
   return <h1>Product ID: {id}</h1>;
+  
 }
 // export default async function UserDetailPage(
 //   {
